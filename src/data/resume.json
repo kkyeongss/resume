@@ -75,7 +75,7 @@
   "skills": {
     "Backend": ["Java", "Spring Boot", "Spring Framework", "JPA", "MyBatis", "JSP", "Thymeleaf"],
     "Database": ["Oracle", "MSSQL", "PostgreSQL"],
-    "Frontend": ["JavaScript", "jQuery", "HTML", "CSS", "Bootstrap"],
+    "Frontend": ["JavaScript", "jQuery"],
     "Tools": ["Linux", "SVN", "Nexacro", "Selenium", "클립리포트", "리포트디자이너"]
   },
 
