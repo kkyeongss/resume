@@ -60,16 +60,16 @@
       {
         "name": "Piggy - 가족 가계부 웹앱",
         "period": "2026",
-        "stack": ["Java", "Spring Boot", "Spring Security", "JPA", "H2", "React", "Vite", "Recharts", "Oracle Cloud"],
+        "stack": ["Java", "Spring Boot", "Spring Security", "JPA", "H2", "React", "Vite", "Recharts", "Oracle Cloud", "Claude Code"],
         "description": "실제로 가족과 함께 사용 중인 가계부 웹앱으로, 개선 사항을 지속적으로 반영하며 운영 중. 수입·지출·저축을 분류해 기록하고 대시보드(도넛 차트·주간 추이)·달력·내역으로 한눈에 관리. 카테고리·결제수단 CRUD, 다크모드(DB 저장), 세션 기반 인증 및 사용자별 데이터 격리 구현. 단일 JAR로 빌드해 같은 와이파이 내 다기기 접속 지원.",
         "link": "https://github.com/kkyeongss/piggy",
         "demo": "https://piggynote.duckdns.org/"
       },
       {
-        "name": "핏오더 - 근무복 발주 추천 서비스",
+        "name": "핏오더 - 근무복 발주 추천 서비스 (공공데이터 활용 공모전 제출작)",
         "period": "2026",
-        "stack": ["Java", "Spring Boot", "Spring Security", "JPA", "PostgreSQL", "Flyway", "Apache POI", "Testcontainers", "React", "TypeScript", "Vite", "Chart.js"],
-        "description": "공공데이터 활용 공모전 제출용으로 개발한 서비스. 공공 근무복 주문 데이터(CSV)와 정원현황·조달청·녹색제품 Open API를 적재하고, 중복·결측 표시 및 체계가 다른 사이즈 코드 매핑으로 데이터 정제. 직전 주문 이력과 정원을 기반으로 품목·사이즈별 발주량을 추천하고 근거를 포함한 엑셀 발주표로 출력하며, 과거 데이터 백테스트로 추천 결과 검증. 과잉 발주 감소에 따른 절감액·탄소 감축량을 ESG 지표로 산출. 데이터 원천별 적재 방식(CSV/API)을 DB 설정으로 관리해 망분리 환경에도 대응.",
+        "stack": ["Java", "Spring Boot", "Spring Security", "JPA", "PostgreSQL", "Flyway", "Apache POI", "Testcontainers", "React", "TypeScript", "Vite", "Chart.js", "Claude Code"],
+        "description": "공공 근무복 주문 데이터(CSV)와 정원현황·조달청·녹색제품 Open API를 적재하고, 중복·결측 표시 및 체계가 다른 사이즈 코드 매핑으로 데이터 정제. 직전 주문 이력과 정원을 기반으로 품목·사이즈별 발주량을 추천하고 근거를 포함한 엑셀 발주표로 출력하며, 과거 데이터 백테스트로 추천 결과 검증. 과잉 발주 감소에 따른 절감액·탄소 감축량을 ESG 지표로 산출. 데이터 원천별 적재 방식(CSV/API)을 DB 설정으로 관리해 망분리 환경에도 대응.",
         "link": "https://github.com/kkyeongss/fit-order",
         "demo": "https://fitorder.duckdns.org"
       }
